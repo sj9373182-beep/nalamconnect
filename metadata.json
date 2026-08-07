@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix NalamConnect",
+  "description": "Tamil Nadu community platform for blood donation matching, medicine search \u0026 pharmacies, and surplus food distribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

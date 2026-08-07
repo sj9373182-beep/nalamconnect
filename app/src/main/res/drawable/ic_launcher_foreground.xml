@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Heart Symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,78 C54,78 28,60 28,42 C28,33 35,26 44,26 C49.5,26 54,29 54,29 C54,29 58.5,26 64,26 C73,26 80,33 80,42 C80,60 54,78 54,78 Z" />
+    <!-- Blood Droplet inside Heart -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M54,34 C54,34 44,46 44,52 C44,57.5 48.5,62 54,62 C59.5,62 64,57.5 64,52 C64,46 54,34 54,34 Z" />
+    <!-- Plus symbol inside blood drop -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.5,47 h3 v3 h-3 z M52.5,50 h3 v3 h-3 z M49.5,50 h3 v3 h-3 z M55.5,50 h3 v3 h-3 z" />
+</vector>
